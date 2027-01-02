@@ -642,7 +642,6 @@
 *.5.188.124.13.nip.io
 *.5.188.124.13.sslip.io
 *.5.188.124.13.traefik.me
-*.5.thetravelingtourguide.com
 *.502cloud.top
 *.502jsq.cc
 *.502jsq.com
@@ -1214,7 +1213,6 @@
 *.adguard.acrobyte.org
 *.adguard.adrianofrongillo.ovh
 *.adguard.aenth.com
-*.adguard.ajinga.net
 *.adguard.almanasports.com
 *.adguard.altgr.xyz
 *.adguard.alu.dog
@@ -2638,7 +2636,6 @@
 *.borbgbfx.cc
 *.borderlessvpn.io
 *.bore.pub
-*.boredomarcade.xyz
 *.boredomss.a.ssl.fastly.net
 *.boredonasndkf.global.ssl.fastly.net
 *.borisov.page
@@ -4532,7 +4529,6 @@
 *.dns.flatuslifir.is
 *.dns.flightspace.net
 *.dns.floriantinney.de
-*.dns.flux24.net
 *.dns.flwagners.com
 *.dns.flyer.vn
 *.dns.flymc.cc
@@ -5560,6 +5556,7 @@
 *.doh.xfinity.com
 *.doh.xorlet.ru
 *.doh.xyz
+*.doh.yspv.ru
 *.doh.ywhost.com
 *.doh.zhongbr.uk
 *.doh.zknt.org
@@ -6056,6 +6053,7 @@
 *.ecoweb-network.com
 *.edcdco.com
 *.eddyaugie4ever.info.north-kazakhstan.su.cdn.cloudflare.net
+*.eddyvpn.com
 *.edf87dd47d352bf3648ab0caf4476ed2.top
 *.edgar.tobkar.net
 *.edge-intl.ygjs.org
@@ -6157,7 +6155,6 @@
 *.emmmmm.me
 *.emnzda.com
 *.emuby.com
-*.en-proxy.com
 *.enclosr.co
 *.enclypt.com
 *.encrypt-panicnitro.me
@@ -9376,6 +9373,7 @@
 *.liquidvpn.com
 *.lisproxy.com
 *.list.proxyloom.com
+*.listening.chinapoem.org
 *.listvpn.net
 *.lite.xdp.es
 *.litebrowser.net
@@ -9965,7 +9963,6 @@
 *.mx1.laoxiao789.com
 *.mx1.therealauthority.com
 *.mxo4bkqvdityebzvp.xyz
-*.mxvhiahu.com
 *.mxvszrpta.com
 *.mxwljsq.com
 *.my-auto-mechanic.com
@@ -10501,7 +10498,6 @@
 *.nsown.com
 *.nstabiology.org
 *.nsv4w.com
-*.ntdll.xyz
 *.nthelead.com
 *.nthlink.com
 *.nthu.cc
@@ -11403,6 +11399,7 @@
 *.proxylokky.com
 *.proxymaster.help
 *.proxymaster.me
+*.proxymefree.com
 *.proxymesh.com
 *.proxymgr.com
 *.proxymint.click
@@ -11412,6 +11409,7 @@
 *.proxymtprototg.xyz
 *.proxymule.com
 *.proxynet.tech
+*.proxyoku.com
 *.proxyorb.com
 *.proxypal.net
 *.proxypartner.yiaitool.com
@@ -11467,6 +11465,7 @@
 *.proxyvpnserver.com
 *.proxyway.com
 *.proxyweb.com.es
+*.proxywebsite.co.uk
 *.proxywindow.com
 *.proxywing.com
 *.proxywizz.com
@@ -12268,6 +12267,7 @@
 *.sfasoftballcamps.com
 *.sfcxop.cc
 *.sfmcut.com
+*.sfsso.cn
 *.sfxhkbifd.ipv64.net
 *.sg-119.cattery.work
 *.sg.101818.xyz
@@ -12526,6 +12526,7 @@
 *.softvpn.help
 *.sohex.xyz
 *.soho-vpn.org
+*.sokemirror.fyi
 *.solarsie.com
 *.solaxy.live
 *.soldervibe.com
@@ -12592,7 +12593,6 @@
 *.speedycdn.fun
 *.speedycdn.space
 *.speedycdn.xyz
-*.speedyth.com
 *.spells.myaddr.dev
 *.spicevpn.com
 *.spide.network
@@ -13232,6 +13232,7 @@
 *.toptip.cc
 *.topvpn-fr.com
 *.topvpn.cc
+*.topvpn.cn
 *.topvpnapp.me.uk
 *.topvpnguides.com
 *.tor.bravesoftware.com
@@ -14828,6 +14829,7 @@
 *.xfxvpn.life
 *.xg8tw7gfox.site
 *.xgndgeyn.com
+*.xhcvjesjdfhdjs.iocijkwedsf.saahee.cn
 *.xhj123.xyz
 *.xhj1314.com
 *.xhj777.com
